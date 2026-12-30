@@ -41,7 +41,7 @@ Congratulations, you now have the "MATRIX.COM" program, which you can run.
 
 ## How it works?
 
-$$
+```math
 {\underline{\mathit{\huge{{{\mathcal{HOW}}\ {\mathbf{\Large{MATRIX}}}}\ {{\mathsf{WoRkS}}{?}}}}}}\newline
 
 {{{{i}\in{[{0}..{24}]}},\quad
@@ -64,6 +64,6 @@ $$
 
 {{{s}={1}}\Longrightarrow{{{a}^{({{t}+{1}})}_{{0},{j}}}={\begin{cases}{{00}_{16}},&{{{a}^{({t})}_{{0},{j}}}={{02}_{16}}},\\{{\mathrm{0F}}_{16}},&{{{a}^{({t})}_{{0},{j}}}\neq{{02}_{16}}}\end{cases}}},
 {{{c}^{({{t}+{1}})}_{{0},{j}}}={\begin{cases}{{c}^{({t})}_{{0},{j}}},&{{{a}^{({t})}_{{0},{j}}}={{02}_{16}}},\\{d},&{{{a}^{({t})}_{{0},{j}}}\neq{{02}_{16}}}\end{cases}}}}\newline
-$$
+```
 
 > NOTE: I LOVE MATH :)
